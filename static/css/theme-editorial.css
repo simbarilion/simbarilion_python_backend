@@ -376,70 +376,119 @@ body.theme-editorial {
     background: var(--ink-deep);
 }
 
-.theme-editorial .hero__bauhaus-cell--arcs::before {
-    content: "{ }";
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: var(--font-mono);
-    font-size: 1.35rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    color: var(--signal);
-}
-
 .theme-editorial .hero__bauhaus-cell--dot {
     background: var(--signal);
-}
-
-.theme-editorial .hero__bauhaus-cell--dot::before {
-    content: "</>";
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: var(--font-mono);
-    font-size: 1.2rem;
-    font-weight: 700;
-    color: #fff;
 }
 
 .theme-editorial .hero__bauhaus-cell--split {
     background: var(--peach);
 }
 
-.theme-editorial .hero__bauhaus-cell--split::before {
-    content: "()";
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: var(--font-mono);
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: var(--ink-deep);
-}
-
 .theme-editorial .hero__bauhaus-cell--moon {
     background: #fff;
 }
 
-.theme-editorial .hero__bauhaus-cell--moon::before {
-    content: ";";
+/* Git graph: continuous trunk at 36%, clear side branch in cell 3 */
+.theme-editorial .hero__bauhaus--git {
+    position: relative;
+}
+
+.theme-editorial .hero__bauhaus--git .git-line {
     position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: var(--font-mono);
-    font-size: 2rem;
-    font-weight: 700;
-    color: var(--ochre);
-    transform: translateY(-4px);
+    left: 36%;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    margin-left: -1.5px;
+    border-radius: 2px;
+    z-index: 1;
+}
+
+.theme-editorial .hero__bauhaus--git .git-node {
+    position: absolute;
+    left: 36%;
+    width: 12px;
+    height: 12px;
+    margin-left: -6px;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.theme-editorial .hero__bauhaus-cell--arcs .git-line {
+    top: 30%;
+    background: var(--signal);
+}
+
+.theme-editorial .hero__bauhaus-cell--arcs .git-node {
+    top: 28%;
+    background: var(--ochre);
+    box-shadow: 0 0 0 3px var(--ink-deep);
+}
+
+.theme-editorial .hero__bauhaus-cell--dot .git-line {
+    background: #fff;
+}
+
+.theme-editorial .hero__bauhaus-cell--dot .git-node {
+    top: 50%;
+    margin-top: -6px;
+    background: var(--ink-deep);
+    box-shadow: 0 0 0 3px var(--signal);
+}
+
+.theme-editorial .hero__bauhaus-cell--split .git-line {
+    background: var(--ink-deep);
+}
+
+.theme-editorial .hero__bauhaus-cell--split .git-node {
+    top: 42%;
+    margin-top: -6px;
+    background: var(--ink-deep);
+    box-shadow: 0 0 0 3px var(--peach);
+}
+
+.theme-editorial .hero__bauhaus--git .git-fork-h {
+    position: absolute;
+    left: 36%;
+    top: 42%;
+    width: 38%;
+    height: 3px;
+    margin-top: -1.5px;
+    background: var(--signal);
+    border-radius: 2px;
+    z-index: 1;
+}
+
+.theme-editorial .hero__bauhaus--git .git-fork-v {
+    position: absolute;
+    left: calc(36% + 38% - 1.5px);
+    top: 42%;
+    width: 3px;
+    height: 36%;
+    background: var(--signal);
+    border-radius: 2px;
+    z-index: 1;
+}
+
+.theme-editorial .hero__bauhaus--git .git-node--branch {
+    left: calc(36% + 38%);
+    top: 78%;
+    margin-left: -6px;
+    margin-top: 0;
+    background: var(--signal);
+    box-shadow: 0 0 0 3px var(--peach);
+}
+
+.theme-editorial .hero__bauhaus-cell--moon .git-line {
+    bottom: 28%;
+    background: var(--ink-deep);
+}
+
+.theme-editorial .hero__bauhaus-cell--moon .git-node {
+    top: auto;
+    bottom: 26%;
+    background: var(--ochre);
+    box-shadow: 0 0 0 3px #fff;
 }
 
 .theme-editorial .hero__scroll-line {
